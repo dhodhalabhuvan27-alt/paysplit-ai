@@ -1,0 +1,17 @@
+{
+  "vendor_name": "Infosys Software Consulting",
+  "invoice_date": "2026-11-15",
+  "currency": "INR",
+  "subtotal": 10000.0,
+  "tax": 1800.0,
+  "total": 11800.0,
+  "line_items": [
+    {
+      "description": "Backend Cloud Integration Hours",
+      "quantity": 10.0,
+      "unit_price": 1000.0,
+      "line_total": 10000.0
+    }
+  ],
+  "detected_fx_rate": null
+}

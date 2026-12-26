@@ -1,0 +1,17 @@
+{
+  "vendor_name": "Swiggy Cloud Kitchen",
+  "invoice_date": "2026-11-17",
+  "currency": "INR",
+  "subtotal": 800.0,
+  "tax": 40.0,
+  "total": 990.0,
+  "line_items": [
+    {
+      "description": "Paneer Biryani",
+      "quantity": 2.0,
+      "unit_price": 400.0,
+      "line_total": 800.0
+    }
+  ],
+  "detected_fx_rate": null
+}

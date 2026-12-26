@@ -1,0 +1,17 @@
+{
+  "vendor_name": "Port Louis Duty Free",
+  "invoice_date": "2026-11-14",
+  "currency": "MUR",
+  "subtotal": 4620.0,
+  "tax": 0.0,
+  "total": 4620.0,
+  "line_items": [
+    {
+      "description": "Mauritian Vanilla & Tea Set",
+      "quantity": 2.0,
+      "unit_price": 2310.0,
+      "line_total": 4620.0
+    }
+  ],
+  "detected_fx_rate": 0.026
+}

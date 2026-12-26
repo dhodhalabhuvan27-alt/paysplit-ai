@@ -1,0 +1,17 @@
+{
+  "vendor_name": null,
+  "invoice_date": null,
+  "currency": "USD",
+  "subtotal": 25.0,
+  "tax": 2.5,
+  "total": 27.5,
+  "line_items": [
+    {
+      "description": "Generic Taxi Trip",
+      "quantity": 1.0,
+      "unit_price": 25.0,
+      "line_total": 25.0
+    }
+  ],
+  "detected_fx_rate": null
+}

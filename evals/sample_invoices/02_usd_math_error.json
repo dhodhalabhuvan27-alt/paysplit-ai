@@ -1,0 +1,23 @@
+{
+  "vendor_name": "Blue Cafe Bistro",
+  "invoice_date": "2026-11-12",
+  "currency": "USD",
+  "subtotal": 40.0,
+  "tax": 5.0,
+  "total": 60.0,
+  "line_items": [
+    {
+      "description": "Avocado Toast",
+      "quantity": 2.0,
+      "unit_price": 12.0,
+      "line_total": 24.0
+    },
+    {
+      "description": "Cold Brew Coffee",
+      "quantity": 2.0,
+      "unit_price": 8.0,
+      "line_total": 16.0
+    }
+  ],
+  "detected_fx_rate": null
+}

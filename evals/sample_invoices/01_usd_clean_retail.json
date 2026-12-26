@@ -1,0 +1,29 @@
+{
+  "vendor_name": "Target Store 1042",
+  "invoice_date": "2026-11-10",
+  "currency": "USD",
+  "subtotal": 54.0,
+  "tax": 4.5,
+  "total": 58.5,
+  "line_items": [
+    {
+      "description": "Organic Milk 1 Gal",
+      "quantity": 2.0,
+      "unit_price": 4.5,
+      "line_total": 9.0
+    },
+    {
+      "description": "Whole Wheat Bread",
+      "quantity": 3.0,
+      "unit_price": 3.0,
+      "line_total": 9.0
+    },
+    {
+      "description": "Wireless Mouse",
+      "quantity": 1.0,
+      "unit_price": 36.0,
+      "line_total": 36.0
+    }
+  ],
+  "detected_fx_rate": null
+}
